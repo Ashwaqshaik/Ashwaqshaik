@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DMS Look-wise Mockups · AlMailem</title>
+    <meta
+      name="description"
+      content="Browsable HTML mockups for the Vehicle Dealership Management System. Sample UI only — not the live product."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="gallery-bar" aria-label="Mockup gallery">
+      <div class="gallery-brand">
+        <strong>DMS Mockups</strong>
+        <span>AlMailem Group</span>
+        <span class="sample-pill" title="Fictional demo content">Sample data</span>
+      </div>
+      <nav class="screen-nav" id="screen-nav" aria-label="Screens"></nav>
+    </header>
+
+    <!-- 1. Configurator -->
+    <section class="screen active" id="screen-configurator" data-title="Configurator">
+      <header class="app-header">
+        <div class="wordmark">DMS <em>AlMailem Group</em></div>
+        <div class="header-tools">
+          <select aria-label="Company" style="padding: 0.4rem 0.55rem; border-radius: 8px; border: 1px solid var(--line)">
+            <option>AlMailem · Salmiya</option>
+            <option>AlMailem · Sharq</option>
+          </select>
+          <div class="avatar" title="Manager">MA</div>
+        </div>
+      </header>
+      <div class="stage wide">
+        <p class="breadcrumb">Configuration / DMS Configurator</p>
+        <div class="config-title">
+          <div>
+            <h1>Configure your dealership</h1>
+            <p>Turn capabilities on or off. Staff only see what you enable.</p>
+          </div>
+          <span class="badge badge-muted">Last saved · today</span>
+        </div>
+        <div class="grid-2">
+          <div class="panel panel-pad">
+            <div class="pkg-group">
+              <h3>Core</h3>
+              <div class="pkg-row">
+                <div>
+                  <span class="label">Vehicle master</span>
+                  <span class="hint">VIN spine · brands · models · photos · documents</span>
+                </div>
+                <span class="badge badge-accent">Always on</span>
+              </div>
+            </div>
+            <div class="pkg-group">
+              <h3>Default retail</h3>
+              <div class="pkg-row" data-pkg="purchase">
+                <div><span class="label">Purchase &amp; intake</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="sale">
+                <div><span class="label">Sales &amp; reservations</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="crm">
+                <div><span class="label">CRM &amp; test drives</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="inspection">
+                <div><span class="label">Inspection</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="reports">
+                <div><span class="label">Reports</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="dashboards">
+                <div><span class="label">Dashboards</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="product">
+                <div><span class="label">Product bridge</span></div>
+                <label class="toggle"><input type="checkbox" checked /><span></span></label>
+              </div>
+            </div>
+            <div class="pkg-group">
+              <h3>Workshop</h3>
+              <div class="pkg-row" data-pkg="service">
+                <div><span class="label">Service</span></div>
+                <label class="toggle"><input type="checkbox" id="toggle-service" /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="garage">
+                <div><span class="label">Garage</span></div>
+                <label class="toggle"><input type="checkbox" /><span></span></label>
+              </div>
+              <div class="pkg-row" data-pkg="dispatch">
+                <div>
+                  <span class="label">Dispatch</span>
+                  <span class="hint">Requires Service</span>
+                </div>
+                <label class="toggle"><input type="checkbox" id="toggle-dispatch" /><span></span></label>
+              </div>
+            </div>
+            <div class="pkg-group">
+              <h3>Retail add-ons</h3>
+              <div class="pkg-row" data-pkg="fi"><div><span class="label">Finance &amp; insurance</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="registration"><div><span class="label">Registration &amp; title</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="appraisal"><div><span class="label">Trade-in appraisal</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="pdi"><div><span class="label">PDI / delivery</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="transfer"><div><span class="label">Branch transfer</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="portal"><div><span class="label">Website &amp; portal</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="warranty"><div><span class="label">Warranty link</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+              <div class="pkg-row" data-pkg="deposit"><div><span class="label">Reservation deposit</span></div><label class="toggle"><input type="checkbox" /><span></span></label></div>
+            </div>
+            <div class="config-actions">
+              <button class="btn btn-primary" type="button" id="btn-apply">Apply changes</button>
+              <button class="btn btn-ghost" type="button" data-go="wizard">Open setup wizard</button>
+            </div>
+          </div>
+          <div>
+            <div class="panel panel-pad">
+              <div class="preview-phone" id="operator-preview">
+                <h3>Preview · Salesperson Today</h3>
+                <p style="margin: 0 0 0.65rem; color: var(--muted); font-size: 0.9rem">Good morning, Sara</p>
+                <div class="preview-actions">
+                  <div>Find</div>
+                  <div>Lead</div>
+                  <div>Test</div>
+                  <div>Reserve</div>
+                </div>
+                <ul style="margin: 0; padding-left: 1.1rem; font-size: 0.9rem; color: var(--muted)">
+                  <li>Call Ahmed — SLA 40m</li>
+                  <li>Test drive 14:00 · VIN …91</li>
+                  <li>Reservation ends tomorrow</li>
+                </ul>
+                <p class="preview-nav" style="margin-top: 0.85rem">
+                  Nav: <strong id="preview-nav-list">Vehicles · CRM · Sales · Inspections · Reports</strong>
+                </p>
+              </div>
+              <div class="dep-box" id="dep-box">
+                Dispatch requires Service = ON · F&amp;I recommends Sale = ON
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Wizard -->
+    <section class="screen" id="screen-wizard" data-title="Setup wizard">
+      <div class="wizard-shell">
+        <div class="wizard-progress" aria-label="Progress">
+          <div class="rail">
+            <span class="dot done"></span>
+            <span class="dot current"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <span class="step">Shape</span>
+          <span class="step on">Packages</span>
+          <span class="step">Defaults</span>
+          <span class="step">Roles</span>
+          <span class="step">Master</span>
+          <span class="step">Go live</span>
+        </div>
+        <div class="wizard-card">
+          <h1>What should this rooftop run?</h1>
+          <p class="sub">Step 2 of 6 · Recommended packs update with your mix.</p>
+          <p style="font-weight: 600; margin: 0 0 0.45rem">Inventory mix</p>
+          <div class="choice-row" id="mix-choices">
+            <button type="button" class="choice" data-mix="used">Used</button>
+            <button type="button" class="choice" data-mix="new">New</button>
+            <button type="button" class="choice selected" data-mix="mixed">Mixed</button>
+          </div>
+          <p style="font-weight: 600; margin: 0 0 0.45rem">Recommended packs for Mixed</p>
+          <div class="check-list">
+            <label><input type="checkbox" checked /> Purchase</label>
+            <label><input type="checkbox" checked /> Sale</label>
+            <label><input type="checkbox" checked /> CRM</label>
+            <label><input type="checkbox" checked /> Inspection</label>
+            <label><input type="checkbox" checked /> Reports</label>
+            <label><input type="checkbox" checked /> Dashboards</label>
+            <label><input type="checkbox" /> Service</label>
+            <label><input type="checkbox" /> F&amp;I</label>
+            <label><input type="checkbox" /> Registration</label>
+          </div>
+          <p style="color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem">
+            Staff will only see enabled modules.
+          </p>
+          <div class="wizard-nav">
+            <button class="btn btn-ghost" type="button" data-go="configurator">Back</button>
+            <button class="btn btn-primary" type="button" data-go="today">Continue →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Today -->
+    <section class="screen" id="screen-today" data-title="Today">
+      <header class="app-header">
+        <div class="wordmark">DMS <em>AlMailem</em></div>
+        <nav class="app-nav" aria-label="Operator">
+          <button type="button" class="linkish active" data-go="today">Today</button>
+          <button type="button" class="linkish" data-go="inventory">Vehicles</button>
+          <button type="button" class="linkish" data-go="today">CRM</button>
+          <button type="button" class="linkish" data-go="today">Sales</button>
+          <button type="button" class="linkish" data-go="inspection">Inspect</button>
+          <button type="button" class="linkish" data-go="today">Reports</button>
+        </nav>
+        <div class="header-tools">
+          <label class="search"><span aria-hidden="true">🔍</span><input placeholder="VIN / name" /></label>
+          <button class="icon-btn" type="button" aria-label="Alerts"><span class="dot"></span></button>
+          <div class="avatar">SA</div>
+        </div>
+      </header>
+      <div class="stage">
+        <div class="today-hero">
+          <h1>Good afternoon, Sara</h1>
+          <p>2 items need you · 1 test drive today</p>
+        </div>
+        <div class="action-tiles">
+          <button type="button" class="action-tile" data-go="inventory">
+            <div class="glyph">VIN</div>
+            <strong>Find vehicle</strong>
+            <span>Search by VIN</span>
+          </button>
+          <button type="button" class="action-tile" data-go="today">
+            <div class="glyph">+</div>
+            <strong>New lead</strong>
+            <span>Capture walk-in</span>
+          </button>
+          <button type="button" class="action-tile" data-go="today">
+            <div class="glyph">TD</div>
+            <strong>Book test drive</strong>
+            <span>Calendar slot</span>
+          </button>
+          <button type="button" class="action-tile" id="tile-reserve" data-go="vehicle">
+            <div class="glyph">R</div>
+            <strong>Reserve vehicle</strong>
+            <span>Lock inventory</span>
+          </button>
+        </div>
+        <div class="panel panel-pad needs-you">
+          <h2>Needs you</h2>
+          <div class="needs-row">
+            <div>
+              <strong>Lead · Ahmed Al-Rashid</strong>
+              <div class="meta">Respond · <span class="badge badge-warn">SLA 40 min left</span></div>
+            </div>
+            <button class="btn btn-ghost" type="button">Open</button>
+          </div>
+          <div class="needs-row">
+            <div>
+              <strong>Reservation · VIN …91A</strong>
+              <div class="meta">Ends tomorrow</div>
+            </div>
+            <button class="btn btn-ghost" type="button" data-go="vehicle">Open</button>
+          </div>
+          <div class="needs-row">
+            <div>
+              <strong>Test drive 14:00</strong>
+              <div class="meta">CX-5 · Lot B</div>
+            </div>
+            <button class="btn btn-primary" type="button" data-go="vehicle">Prep</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Inventory -->
+    <section class="screen" id="screen-inventory" data-title="Inventory">
+      <header class="app-header">
+        <div class="wordmark">DMS <em>AlMailem</em></div>
+        <nav class="app-nav">
+          <button type="button" class="linkish" data-go="today">Today</button>
+          <button type="button" class="linkish active" data-go="inventory">Vehicles</button>
+          <button type="button" class="linkish" data-go="today">CRM</button>
+          <button type="button" class="linkish" data-go="today">Sales</button>
+          <button type="button" class="linkish" data-go="inspection">Inspect</button>
+        </nav>
+        <div class="header-tools">
+          <label class="search"><span aria-hidden="true">🔍</span><input placeholder="VIN" /></label>
+          <div class="avatar">SA</div>
+        </div>
+      </header>
+      <div class="stage wide">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem">
+          <h1 class="display" style="font-size: 1.35rem">Vehicles</h1>
+          <button class="btn btn-primary" type="button">+ Add</button>
+        </div>
+        <div class="filters">
+          <select aria-label="State"><option>State</option><option>Available</option><option>Reserved</option></select>
+          <select aria-label="Age"><option>Age bucket</option><option>0–30</option><option>31–60</option></select>
+          <select aria-label="Brand"><option>Brand</option><option>Mazda</option><option>Toyota</option></select>
+          <select aria-label="Branch"><option>Branch</option><option>Salmiya</option></select>
+        </div>
+        <div class="kanban">
+          <div class="kanban-col">
+            <h3>Available (12)</h3>
+            <button type="button" class="vehicle-card" data-go="vehicle">
+              <div class="shot" style="background-image: url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&amp;fit=crop&amp;w=800&amp;q=70')"></div>
+              <div class="body">
+                <strong>Mazda CX-5</strong>
+                <div class="sub">2022 · Crystal White</div>
+                <div class="sub">VIN MHK…8K2</div>
+                <div class="meta-row">
+                  <span class="badge badge-ok">Available</span>
+                  <span class="sub">Age 31–60 d</span>
+                </div>
+              </div>
+            </button>
+            <button type="button" class="vehicle-card" data-go="vehicle">
+              <div class="shot" style="background-image: url('https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&amp;fit=crop&amp;w=800&amp;q=70')"></div>
+              <div class="body">
+                <strong>Honda Accord</strong>
+                <div class="sub">2023 · Blue</div>
+                <div class="sub">VIN 1HG…4F1</div>
+                <div class="meta-row">
+                  <span class="badge badge-ok">Available</span>
+                  <span class="sub">Age 0–30 d</span>
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="kanban-col">
+            <h3>Reserved (3)</h3>
+            <button type="button" class="vehicle-card" data-go="vehicle">
+              <div class="shot" style="background-image: url('https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&amp;fit=crop&amp;w=800&amp;q=70')"></div>
+              <div class="body">
+                <strong>Toyota Camry</strong>
+                <div class="sub">2021 · Silver</div>
+                <div class="sub">VIN JTN…91A</div>
+                <div class="meta-row">
+                  <span class="badge badge-warn">Reserved</span>
+                  <span class="sub">Exp. 2 days</span>
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="kanban-col">
+            <h3>In service (2)</h3>
+            <button type="button" class="vehicle-card" data-go="vehicle">
+              <div class="shot" style="background-image: url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&amp;fit=crop&amp;w=800&amp;q=70')"></div>
+              <div class="body">
+                <strong>Nissan Patrol</strong>
+                <div class="sub">2020 · Black</div>
+                <div class="sub">VIN JN8…3Q1</div>
+                <div class="meta-row">
+                  <span class="badge badge-accent">In service</span>
+                  <span class="sub">Was Available</span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Vehicle detail -->
+    <section class="screen" id="screen-vehicle" data-title="Vehicle">
+      <div class="vehicle-top">
+        <div class="vehicle-chip-bar">
+          <button class="btn btn-ghost" type="button" data-go="inventory" style="padding: 0.3rem 0.55rem">← Vehicles</button>
+          <span>VIN MHK…8K2</span>
+          <span class="badge badge-ok" id="vehicle-state-badge">Available</span>
+          <span>Age 47d</span>
+          <span>Branch Salmiya</span>
+        </div>
+        <div
+          class="hero-photo"
+          role="img"
+          aria-label="Mazda CX-5 cover photo"
+          style="background-image: url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&amp;fit=crop&amp;w=1600&amp;q=75')"
+        ></div>
+      </div>
+      <div class="vehicle-main">
+        <div class="brand-line">Mazda</div>
+        <h1>CX-5 2.5 Touring</h1>
+        <p class="vehicle-specs">2022 · Crystal White · Petrol · Automatic · 42,100 km</p>
+        <div class="vehicle-actions">
+          <button class="btn btn-primary" type="button" id="btn-open-reserve">Reserve</button>
+          <button class="btn btn-ghost" type="button">Book test drive</button>
+          <button class="btn btn-ghost" type="button" data-go="inspection">Start inspection</button>
+        </div>
+        <details class="panel" style="margin-bottom: 1rem">
+          <summary class="panel-pad" style="cursor: pointer; font-weight: 600">Manager cost strip (collapsed for Sales)</summary>
+          <div class="cost-strip" style="margin: 0 0.75rem 0.75rem">
+            <div><strong>Purchase</strong>4,200</div>
+            <div><strong>Extra</strong>310</div>
+            <div><strong>Total</strong>4,510</div>
+            <div><strong>Holding</strong>88</div>
+            <div><strong>All-in</strong>4,598</div>
+            <div><strong>List</strong>5,450</div>
+            <div><strong>Margin</strong>—</div>
+          </div>
+        </details>
+        <div class="tabs" role="tablist">
+          <button type="button" class="active">Overview</button>
+          <button type="button">Photos</button>
+          <button type="button">Features</button>
+          <button type="button">Documents</button>
+          <button type="button">Inspections</button>
+          <button type="button">Test drives</button>
+          <button type="button">Sales</button>
+        </div>
+        <div class="overview-grid panel panel-pad">
+          <p><strong>Documents</strong> 3/5 received</p>
+          <p><strong>Last inspection</strong> Passed</p>
+          <p><strong>Features</strong> Sunroof · Leather · ADAS</p>
+          <p><strong>Open items</strong> None</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Inspection -->
+    <section class="screen" id="screen-inspection" data-title="Inspection">
+      <header class="app-header">
+        <div class="wordmark">DMS <em>AlMailem</em></div>
+        <nav class="app-nav">
+          <button type="button" class="linkish" data-go="today">Today</button>
+          <button type="button" class="linkish" data-go="inventory">Vehicles</button>
+          <button type="button" class="linkish active" data-go="inspection">Inspect</button>
+        </nav>
+        <div class="header-tools"><div class="avatar">SA</div></div>
+      </header>
+      <div class="stage wide">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.35rem">
+          <h1 class="display" style="font-size: 1.35rem">Inspection · Pre-sale · In progress</h1>
+          <span class="badge badge-accent">VIN MHK…8K2</span>
+        </div>
+        <div class="progress-bar" aria-hidden="true"><i></i></div>
+        <p style="color: var(--muted); margin: 0 0 1rem">12/20 items</p>
+        <div class="inspect-layout">
+          <div class="panel panel-pad">
+            <h2 style="font-size: 1rem; margin-bottom: 0.5rem">Exterior</h2>
+            <label class="check-item"><input type="checkbox" checked /> Body panels</label>
+            <label class="check-item"><input type="checkbox" checked /> Lights</label>
+            <label class="check-item"><input type="checkbox" /> Tyres</label>
+            <label class="check-item"><input type="checkbox" /> Glass</label>
+            <h2 style="font-size: 1rem; margin: 1rem 0 0.5rem">Interior</h2>
+            <label class="check-item"><input type="checkbox" checked /> Seats</label>
+            <label class="check-item"><input type="checkbox" /> Electronics</label>
+          </div>
+          <div class="panel panel-pad">
+            <h2 style="font-size: 1rem; margin-bottom: 0.65rem">Photos</h2>
+            <div class="photo-grid">
+              <div class="ph">+</div>
+              <div class="ph filled" style="background-image: url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&amp;fit=crop&amp;w=400&amp;q=60')"></div>
+              <div class="ph filled" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=400&amp;q=60')"></div>
+            </div>
+            <p style="margin: 1rem 0 0.35rem; font-weight: 600">Overall rating ★★★★☆</p>
+            <p style="margin: 0 0 1rem">
+              Result
+              <label style="margin-left: 0.5rem"><input type="radio" name="result" /> Pass</label>
+              <label style="margin-left: 0.5rem"><input type="radio" name="result" /> Fail</label>
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.45rem">
+              <button class="btn btn-ghost" type="button">PDF</button>
+              <button class="btn btn-ghost" type="button">Email</button>
+              <button class="btn btn-primary" type="button">Done</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Manager ops -->
+    <section class="screen" id="screen-manager" data-title="Manager ops">
+      <header class="app-header">
+        <div class="wordmark">DMS <em>AlMailem</em></div>
+        <nav class="app-nav">
+          <button type="button" class="linkish active" data-go="manager">Operations</button>
+          <button type="button" class="linkish" data-go="configurator">Configurator</button>
+        </nav>
+        <div class="header-tools"><div class="avatar">MA</div></div>
+      </header>
+      <div class="stage">
+        <h1 class="display" style="font-size: 1.45rem; margin-bottom: 1rem">Operations</h1>
+        <div class="kpi-row">
+          <div class="kpi warn"><div class="n">4</div><div class="l">Aged 90+</div></div>
+          <div class="kpi danger"><div class="n">1</div><div class="l">SLA breach</div></div>
+          <div class="kpi warn"><div class="n">2</div><div class="l">Resv expiring</div></div>
+          <div class="kpi"><div class="n">3</div><div class="l">Price review due</div></div>
+        </div>
+        <div class="panel panel-pad">
+          <div class="needs-row">
+            <div><strong>VIN …3Q1</strong><div class="meta">112 days · All-in high</div></div>
+            <button class="btn btn-ghost" type="button" data-go="vehicle">Open review</button>
+          </div>
+          <div class="needs-row">
+            <div><strong>Lead Noura</strong><div class="meta">SLA breached</div></div>
+            <button class="btn btn-primary" type="button">Assign</button>
+          </div>
+        </div>
+        <p class="footer-note">
+          <button class="btn btn-ghost" type="button" data-go="configurator">Open DMS Configurator</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- Reserve drawer -->
+    <div class="overlay" id="reserve-overlay" aria-hidden="true">
+      <aside class="drawer" role="dialog" aria-labelledby="reserve-title">
+        <h2 id="reserve-title">Reserve vehicle</h2>
+        <p class="context">Mazda CX-5 · VIN MHK…8K2 · <span class="badge badge-ok">Available</span></p>
+        <div class="field">
+          <label for="reserve-customer">Customer</label>
+          <select id="reserve-customer">
+            <option>Ahmed Al-Rashid</option>
+            <option>Noura Hassan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="reserve-until">Hold until</label>
+          <input id="reserve-until" type="date" value="2026-04-18" />
+        </div>
+        <p style="color: var(--muted); font-size: 0.9rem">
+          Vehicle will lock to Reserved. Auto-release when hold expires.
+          Deposit fields stay hidden while that package is off.
+        </p>
+        <div class="drawer-actions">
+          <button class="btn btn-ghost" type="button" id="btn-reserve-cancel">Cancel</button>
+          <button class="btn btn-primary" type="button" id="btn-reserve-confirm">Confirm reserve</button>
+        </div>
+      </aside>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
